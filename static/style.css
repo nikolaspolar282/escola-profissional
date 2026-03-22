@@ -1,0 +1,46 @@
+body{
+    font-family: Arial;
+    margin:0;
+    display:flex;
+    background:#f1f5f9;
+}
+
+.sidebar{
+    width:220px;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+}
+
+.sidebar button{
+    width:100%;
+    margin:5px 0;
+    padding:10px;
+    background:#2563eb;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+.main{
+    flex:1;
+    padding:20px;
+}
+
+.hide{display:none;}
+
+.card{
+    background:white;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+}
+
+footer{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}

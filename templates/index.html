@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Escola Profissional</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Escola</h2>
+    <button onclick="show('dashboard')">Dashboard</button>
+    <button onclick="show('alunos')">Alunos</button>
+    <button onclick="show('professores')">Professores</button>
+</div>
+
+<div class="main">
+
+    <!-- DASHBOARD -->
+    <div id="dashboard">
+        <h2>Dashboard</h2>
+        <canvas id="graficoCursos"></canvas>
+    </div>
+
+    <!-- ALUNOS -->
+    <div id="alunos" class="hide">
+        <h3>Alunos</h3>
+
+        <div class="topbar">
+            <input id="buscaAluno" placeholder="Buscar aluno...">
+            <select id="filtroCurso"></select>
+        </div>
+
+        <input id="alunoNome" placeholder="Nome">
+        <select id="alunoCurso"></select>
+        <button onclick="addAluno()">Adicionar</button>
+
+        <div id="listaAlunos"></div>
+    </div>
+
+    <!-- PROFESSORES -->
+    <div id="professores" class="hide">
+        <h3>Professores</h3>
+
+        <input id="profNome" placeholder="Nome do professor">
+        <select id="profCurso"></select>
+        <button onclick="addProf()">Adicionar</button>
+
+        <div id="listaProf"></div>
+    </div>
+
+</div>
+
+<footer>© Sistema Profissional</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
